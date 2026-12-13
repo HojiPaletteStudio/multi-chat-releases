@@ -1,0 +1,13 @@
+{
+    "fetch_url":  "https://www.youtube.com/youtubei/v1/live_chat/get_live_chat?key={API_KEY}",
+    "continuation_regexes":  [
+                                 "\"continuation\":\"([^\"]+)\""
+                             ],
+    "client_version_regexes":  [
+                                   "\"clientVersion\":\"([^\"]+)\""
+                               ],
+    "api_key_regexes":  [
+                            "\"INNERTUBE_API_KEY\":\"([^\"]+)\"",
+                            "\"apiKey\":\"([^\"]+)\""
+                        ]
+}
